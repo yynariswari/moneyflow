@@ -1,0 +1,187 @@
+😍 Arsitektur
+
+moneyflow/
+
+├── moneyflow-api/
+│   └── Laravel
+│
+└── moneyflow-web/
+    └── React + TypeScript
+
+
+
+😍 Backend
+
+Laravel 12
+PHP
+MySQL
+Sanctum
+REST API
+
+
+😍 Frontend
+
+React
+TypeScript
+Axios
+React Router
+
+
+ ✨✨✨✨✨✨✨✨ Fitur V1 ✨✨✨✨✨✨✨✨✨
+
+😍 Auth
+
+Register
+Login
+Logout
+
+
+😍 Transaction
+
+Tambah transaksi
+Edit transaksi
+Hapus transaksi
+List transaksi
+
+
+😍 Dashboard
+
+Total Income
+Total Expense
+Balance
+
+
+ ✨✨✨✨✨ Database
+
+😍 users
+
+Laravel bawaan.
+
+
+😍 transactions
+
+id
+user_id
+type
+title
+amount
+transaction_date
+created_at
+updated_at
+
+Contoh data:
+1
+1
+income
+Gaji
+5000000
+2026-06-01
+
+2
+1
+expense
+Ngopi
+35000
+2026-06-02
+
+
+✨✨✨✨✨ Endpoint API
+
+😍 Auth
+
+POST /api/register
+POST /api/login
+POST /api/logout
+
+
+😍 Transaction
+
+GET    /api/transactions
+GET    /api/transactions/{id}
+POST   /api/transactions
+PUT    /api/transactions/{id}
+DELETE /api/transactions/{id}
+
+
+😍 Dashboard
+
+GET /api/dashboard
+
+Response:
+
+{
+  "income": 5000000,
+  "expense": 1200000,
+  "balance": 3800000
+}
+
+
+
+✨✨✨✨✨ Frontend Pages
+
+😍 Public
+
+/login
+/register
+
+
+😍 Private
+
+/dashboard
+/transactions
+/transactions/create
+/transactions/edit/:id
+
+
+
+✨✨✨✨✨✨✨✨ Struktur React ✨✨✨✨✨✨✨✨✨
+
+src
+
+├── pages
+│   ├── Login.tsx
+│   ├── Register.tsx
+│   ├── Dashboard.tsx
+│   └── Transactions.tsx
+│
+├── services
+│   └── api.ts
+│
+├── types
+│   └── transaction.ts
+│
+├── components
+│
+└── router
+
+
+😍 Yang Akan Dipelajari
+
+Dari proyek ini kamu akan dapat:
+
+✅ Laravel Migration
+
+✅ Laravel Model
+
+✅ Laravel Controller
+
+✅ REST API
+
+✅ Sanctum
+
+✅ React
+
+✅ TypeScript
+
+✅ Axios
+
+✅ React Router
+
+✅ CRUD
+
+✅ GitHub Portfolio
+
+Developed a full-stack personal finance application using Laravel REST API, React.js, TypeScript, MySQL, Sanctum Authentication, Axios, and React Router.
+
+😍😍😍😍😍😍😍😍😍😍😍😍😍😍
+
